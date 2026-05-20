@@ -1,27 +1,38 @@
-import './App.css';
+import "./App.css";
 
 function App() {
+
+  const name = "Sumio Mondo"
+  const hobby = "Resolver coisas"
+  const serie = "Twin Peaks"
+  const curso = "Policia"
+  const cor = "Verde"
+
   return (
-    <div className="App">
-      <header className="App-header">
-        <img src="Octocat.png" className="App-logo" alt="logo" />
-        <p>
-          GitHub Codespaces <span className="heart">♥️</span> React
-        </p>
-        <p className="small">
-          Edit <code>src/App.jsx</code> and save to reload.
-        </p>
-        <p>
-          <a
-            className="App-link"
-            href="https://reactjs.org"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Learn React
-          </a>
-        </p>
-      </header>
+    <div className="app">
+
+      <div className="card">
+
+        <img
+          src="https://preview.redd.it/yasushi-kamijo-looks-a-lot-like-sumio-mondo-was-this-v0-2cgq5bpxegb91.png?width=192&format=png&auto=webp&s=bd21fa32523ed88b6f8f760a01dc952043458383"
+          alt="perfil"
+        />
+
+        <h1>{name}</h1>
+
+        <p>Hobby: {hobby}</p>
+
+        <p>Serie favorita: {serie}</p>
+
+        <p>Curso: {curso}</p>
+
+        <p>Cor favorita: {cor}</p>
+
+        <button>
+          Seguir
+        </button>
+
+      </div>
     </div>
   );
 }
